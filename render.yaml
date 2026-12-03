@@ -24,4 +24,4 @@ services:
       - key: CORS_ORIGINS
         sync: false
       - key: CORS_ORIGIN_REGEX
-        value: 'https://.*\.(onrender\.com|vercel\.app)'
+        value: 'https://.*'
